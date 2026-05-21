@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.bank.controller.StatementController">
+   <children>
+      <Label layoutX="41.0" layoutY="52.0" text="Welcome " />
+      <Label fx:id="statementNameLabel" layoutX="100.0" layoutY="52.0" text="Mr.Jon" />
+      <Label layoutX="422.0" layoutY="60.0" text="Balance: " />
+      <Label fx:id="balanceLabel" layoutX="478.0" layoutY="60.0" text="0.00" />
+      <Button layoutX="410.0" layoutY="24.0" mnemonicParsing="false" onAction="#dashboardButton" text="Dashboard" />
+      <Button layoutX="489.0" layoutY="24.0" mnemonicParsing="false" onAction="#logoutButton" text="Logout" />
+      <TableView fx:id="tableView" layoutX="15.0" layoutY="118.0" onMouseClicked="#selectEvent" prefHeight="165.0" prefWidth="569.0">
+        <columns>
+          <TableColumn fx:id="mobileColumn" prefWidth="193.99996948242188" text="Mobile " />
+          <TableColumn fx:id="typeColumn" prefWidth="202.0" text="Type" />
+            <TableColumn fx:id="amountColumn" prefWidth="168.666748046875" text="Amount" />
+        </columns>
+      </TableView>
+      <TextField fx:id="searchField" layoutX="20.0" layoutY="85.0" onKeyReleased="#searchEvent" prefHeight="25.0" prefWidth="558.0" promptText="Type and search here" />
+      <Button fx:id="deleteButton" layoutX="261.0" layoutY="338.0" mnemonicParsing="false" onAction="#deleteButton" text="Delete" />
+      <Button fx:id="updateButton" layoutX="358.0" layoutY="338.0" mnemonicParsing="false" onAction="#upActionButton" text="Update" visible="false" />
+      <Button fx:id="saveButton" layoutX="422.0" layoutY="338.0" mnemonicParsing="false" onAction="#saveActionButton" text="Save" visible="false" />
+      <Label layoutX="403.0" layoutY="283.0" text="Amount" />
+      <TextField fx:id="amountStateField" layoutX="403.0" layoutY="300.0" />
+      <TextField fx:id="typeStateField" layoutX="25.0" layoutY="355.0" />
+      <Label layoutX="22.0" layoutY="338.0" text="Type" />
+      <Label layoutX="19.0" layoutY="291.0" text="Mobile" />
+      <TextField fx:id="mobileStateField" layoutX="19.0" layoutY="308.0" />
+   </children>
+</AnchorPane>

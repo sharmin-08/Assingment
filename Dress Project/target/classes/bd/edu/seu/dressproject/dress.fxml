@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.ColorPicker?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="501.0" prefWidth="604.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.dressproject.controller.DressController">
+   <children>
+      <Label layoutX="232.0" layoutY="14.0" text="Dress Collection" textFill="#2b788b" underline="true">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="47.0" layoutY="41.0" text="Dress Name:">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <TextField fx:id="dressNameTextField" layoutX="47.0" layoutY="58.0" />
+      <Label layoutX="47.0" layoutY="104.0" text="Dress Type:">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <ChoiceBox fx:id="dressChoiceBox" layoutX="47.0" layoutY="124.0" prefWidth="150.0" />
+      <Label layoutX="49.0" layoutY="168.0" text="Available Size:">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <ChoiceBox fx:id="sizeComboBox" layoutX="49.0" layoutY="184.0" prefWidth="150.0" />
+      <Label layoutX="47.0" layoutY="238.0" />
+      <Label layoutX="56.0" layoutY="228.0" text="Dress color:">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <ColorPicker fx:id="dressColorPicker" layoutX="51.0" layoutY="247.0" />
+      <Label layoutX="51.0" layoutY="293.0" text="Price:">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <Slider fx:id="priceSlider" layoutX="50.0" layoutY="312.0" />
+      <Label layoutX="56.0" layoutY="356.0" text="Dress Details:">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="dressTextArea" layoutX="50.0" layoutY="375.0" prefHeight="62.0" prefWidth="199.0" />
+      <Separator layoutX="286.0" layoutY="55.0" orientation="VERTICAL" prefHeight="372.0" prefWidth="28.0" />
+      <Label layoutX="323.0" layoutY="61.0" text="Last Purchase Date:">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <DatePicker fx:id="datePicker" layoutX="324.0" layoutY="83.0" />
+      <Label layoutX="325.0" layoutY="127.0" text="Available Quantity:">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <Label layoutX="332.0" layoutY="187.0" text="Discount Code:">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <PasswordField fx:id="discountPasswordField" layoutX="327.0" layoutY="209.0" />
+      <Label layoutX="327.0" layoutY="262.0" text="Target Customer:">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <RadioButton layoutX="337.0" layoutY="294.0" mnemonicParsing="false" text="Female">
+         <toggleGroup>
+            <ToggleGroup fx:id="genderToggle" />
+         </toggleGroup></RadioButton>
+      <RadioButton layoutX="410.0" layoutY="294.0" mnemonicParsing="false" text="Male" toggleGroup="$genderToggle" />
+      <CheckBox fx:id="boostingCheckBox" layoutX="330.0" layoutY="345.0" mnemonicParsing="false" text="Enable Facebook Boosting">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </CheckBox>
+      <Spinner fx:id="quantitySpinner" layoutX="327.0" layoutY="146.0" />
+      <Button layoutX="276.0" layoutY="437.0" mnemonicParsing="false" onAction="#saveButton" text="Save" />
+      <Button layoutX="520.0" layoutY="14.0" mnemonicParsing="false" onAction="#showButton" prefHeight="27.0" prefWidth="66.0" text="Show List" />
+      <Label fx:id="nameLabel" layoutX="52.0" layoutY="87.0" />
+      <Label fx:id="typeLabel" layoutX="52.0" layoutY="150.0" />
+      <Label fx:id="sizeLabel" layoutX="52.0" layoutY="213.0" textFill="#db1010">
+         <font>
+            <Font size="11.0" />
+         </font>
+      </Label>
+      <Label fx:id="colorLabel" layoutX="56.0" layoutY="273.0" textFill="#e91414">
+         <font>
+            <Font size="11.0" />
+         </font>
+      </Label>
+      <Label fx:id="priceLabel" layoutX="52.0" layoutY="326.0" textFill="#c92222">
+         <font>
+            <Font size="11.0" />
+         </font>
+      </Label>
+      <Label fx:id="detailsLabel" layoutX="52.0" layoutY="441.0" textFill="#c51a1a">
+         <font>
+            <Font size="11.0" />
+         </font>
+      </Label>
+      <Label fx:id="dateLabel" layoutX="332.0" layoutY="105.0" textFill="#dd1d1d">
+         <font>
+            <Font size="11.0" />
+         </font>
+      </Label>
+      <Label fx:id="quantityLabel" layoutX="332.0" layoutY="169.0" textFill="#d01515">
+         <font>
+            <Font size="11.0" />
+         </font>
+      </Label>
+      <Label fx:id="codeLabel" layoutX="332.0" layoutY="232.0" textFill="#d01717">
+         <font>
+            <Font size="11.0" />
+         </font>
+      </Label>
+      <Label fx:id="genderLabel" layoutX="340.0" layoutY="317.0" textFill="#e91e1e">
+         <font>
+            <Font size="11.0" />
+         </font>
+      </Label>
+      <Label fx:id="saveLabel" layoutX="272.0" layoutY="462.0" textFill="#2d8b45" />
+      <Label fx:id="nameLabel" layoutX="52.0" layoutY="78.0" textFill="#cc2121">
+         <font>
+            <Font size="11.0" />
+         </font>
+      </Label>
+      <Label />
+      <Label fx:id="typeLabel" layoutX="52.0" layoutY="150.0" textFill="#e01515">
+         <font>
+            <Font size="11.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

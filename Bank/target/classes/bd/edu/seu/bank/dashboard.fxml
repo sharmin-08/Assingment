@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.bank.controller.DashboardController">
+   <children>
+      <Label layoutX="31.0" layoutY="42.0" text="Welcome " />
+      <Label fx:id="dashboardNameLabel" layoutX="90.0" layoutY="42.0" text="Mr.Jon" />
+      <Label layoutX="412.0" layoutY="50.0" text="Balance: " />
+      <Label fx:id="balanceLabel" layoutX="468.0" layoutY="50.0" text="0.00" />
+      <Button layoutX="398.0" layoutY="14.0" mnemonicParsing="false" onAction="#statementButton" text="statement" />
+      <Button layoutX="479.0" layoutY="14.0" mnemonicParsing="false" onAction="#logoutButton" text="Logout" />
+      <Label layoutX="70.0" layoutY="93.0" text="Deposit" />
+      <Label layoutX="425.0" layoutY="84.0" text="withdraw" />
+      <Separator orientation="VERTICAL" prefHeight="200.0" />
+      <Separator layoutX="287.0" layoutY="100.0" orientation="VERTICAL" prefHeight="200.0" />
+      <Label layoutX="56.0" layoutY="135.0" text="Mobile" />
+      <TextField fx:id="withdrawMobileField" layoutX="323.0" layoutY="143.0" />
+      <Label layoutX="56.0" layoutY="207.0" text="Amount" />
+      <TextField fx:id="depositAmountField" layoutX="52.0" layoutY="224.0" />
+      <Button layoutX="92.0" layoutY="310.0" mnemonicParsing="false" onAction="#depositButton" text="Deposite" />
+      <Label layoutX="327.0" layoutY="135.0" />
+      <Label layoutX="327.0" layoutY="126.0" text="Mobile" />
+      <Label layoutX="327.0" layoutY="215.0" text="Amount" />
+      <TextField fx:id="withdeawAmountField" layoutX="323.0" layoutY="232.0" />
+      <Button layoutX="366.0" layoutY="310.0" mnemonicParsing="false" onAction="#withdrawButton" text="Withdraw" />
+      <TextField fx:id="depositMobileField" layoutX="52.0" layoutY="155.0" />
+   </children>
+</AnchorPane>

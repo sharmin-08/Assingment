@@ -1,0 +1,3 @@
+Cardigan,Sweater,Medium,0xffffffff,3214.2856064296902,Oversized,2026-01-01,12,a12,Female,true
+Oversized Hoodie,Hoodie,Large,0xffffffff,2058.201154073079,Oversized,2026-01-02,13,c23,Female,true
+Jan Hoodie,Hoodie,Medium,0xffffffff,2359.788383756365,Oversized,2026-01-03,12,d2,Female,true
